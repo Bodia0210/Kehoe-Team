@@ -1,0 +1,20 @@
+{
+  "name": "kel-midwest-connect-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Device-local workspace prototype for IT evaluation; no multi-user backend.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node scripts/serve.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test tests/*.test.cjs",
+    "format": "prettier --write . --ignore-path .prettierignore",
+    "format:check": "prettier --check . --ignore-path .prettierignore",
+    "dev": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
+  }
+}
